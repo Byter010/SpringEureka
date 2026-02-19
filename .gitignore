@@ -1,0 +1,19 @@
+# Java
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Env
+.env
+
+# Docker volumes
+volume-data/
+
+# OS
+.DS_Store
